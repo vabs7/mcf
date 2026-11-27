@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home</title>
+    <title>My Capital Farm</title>
     <style>
       *,
       *::before,
@@ -30,6 +30,8 @@
       main {
         flex: 1;
         display: flex;
+        align-items: center;
+        justify-content: center;
       }
 
       section {
@@ -37,6 +39,15 @@
         max-width: 720px;
         margin: 0 auto;
         padding: 4rem 1.5rem;
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(1.75rem, 4vw, 2.75rem);
+        font-weight: 700;
+        letter-spacing: -0.025em;
+        color: #0f172a;
       }
 
       footer {
@@ -82,12 +93,14 @@
   </head>
   <body>
     <main>
-      <section aria-label="Main section"></section>
+      <section aria-label="My Capital Farm">
+        <h1>My Capital Farm</h1>
+      </section>
     </main>
 
     <footer>
       <div class="footer-inner">
-        <p>&copy; 2026 All rights reserved.</p>
+        <p>&copy; 2026 My Capital Farm. All rights reserved.</p>
         <a href="privacy-policy.html">Privacy Policy</a>
       </div>
     </footer>
