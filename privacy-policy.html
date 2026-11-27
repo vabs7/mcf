@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy — MyCapitalFarm</title>
+    <link rel="icon" type="image/png" href="ic_launcher.png" />
+    <link rel="apple-touch-icon" href="ic_launcher.png" />
     <style>
       *,
       *::before,
@@ -36,13 +38,36 @@
         padding: 3rem 1.5rem 4rem;
       }
 
+      .top-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 2rem;
+      }
+
+      .brand-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.625rem;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: #0f172a;
+        text-decoration: none;
+      }
+
+      .brand-link img {
+        width: 28px;
+        height: 28px;
+        border-radius: 7px;
+      }
+
       .back-link {
         display: inline-block;
         font-size: 0.875rem;
         font-weight: 500;
         color: #64748b;
         text-decoration: none;
-        margin-bottom: 2rem;
       }
 
       .back-link:hover {
@@ -160,7 +185,13 @@
   </head>
   <body>
     <main>
-      <a class="back-link" href="index.html">&larr; Back</a>
+      <div class="top-bar">
+        <a class="brand-link" href="index.html">
+          <img src="ic_launcher.png" alt="My Capital Farm logo" width="28" height="28" />
+          <span>My Capital Farm</span>
+        </a>
+        <a class="back-link" href="index.html">&larr; Back</a>
+      </div>
       <section>
         <h1>Privacy Policy for MyCapitalFarm</h1>
 
